@@ -1,0 +1,18 @@
+.container {
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    .inp_btn {
+display: flex;
+align-items: center;
+justify-content: center;
+
+    }
+.list {
+    .card {
+        img {
+            width: 300px;
+        }
+    }
+}
+}
